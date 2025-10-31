@@ -1,0 +1,226 @@
+@import url('reset.css');
+
+h1 {
+    color: #F3F3F3;
+    font-family: 'Playfair Display', serif;
+    font-size: 168px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+h2 {color: #F3F3F3;
+    font-family: "Playfair Display";
+    font-size: 66px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+}
+
+h4 { 
+    color: #F3F3F3;
+    font-family: "Playfair Display";
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.block1 {
+    width: 1440px;
+    height: 858px;
+    background-color: #2E8753;
+    position: relative;
+
+    .block1__title {
+        display: flex;
+        padding: 0 24px;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .block1__subtitle {
+        position: absolute;
+        top: 224px;
+        left: 362px;
+        display: flex;
+        width: 613px;
+        flex-direction: column;
+        align-items: center;
+
+        div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            align-self: stretch;
+        }
+    }
+
+
+    img {
+        position: absolute;
+        bottom: 0;
+    }
+}
+
+.block2 {
+    width: 1440px;
+    height: 830px;
+    background-color: #2E8753;
+    position: relative;
+
+    .block2__subtitle { 
+        padding-left: 18%;
+
+        display: flex;
+        width: 915.505px;
+        flex-direction: column;
+        align-items: center;
+        gap: 34px;
+
+        div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            align-self: stretch;
+        }   
+    }
+
+    h2 {
+        position: absolute;
+        top: 10%;
+        left: 50%;
+        transform: translate(-50%, -50%); 
+    }
+
+    p {
+        color: #FFF;
+        font-family: "Playfair Display";
+        font-size: 21px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal; 
+    }
+
+    .block2_p_left {
+        width: 477px;
+
+        position: absolute;
+        left: 257px;
+        top: 148px;
+    }
+
+    .block2_p_right {
+        width: 344px;
+        text-align: right;
+
+        position: absolute;
+        right: 254px;
+        top: 148px;
+    }
+
+    img {
+        position: absolute;
+        top: 0;
+    }
+}
+
+.block3 {
+    width: 1440px;
+    height: 1950px;
+    background-color: #2E8753;
+    position: relative;
+
+    img {
+        position: absolute;
+        top: 0;
+    }
+}
+
+.block4 {
+    width: 1440px;
+    height: 830px;
+    background-color: #F3F3F3;
+    position: relative;
+
+    .wor1 {
+        color: #2E8753;
+        font-family: "Playfair Display";
+        font-size: 42.83px;
+        font-style: normal;
+        font-weight: 800;
+        line-height: normal;
+        transform: translate(5px, 100px);
+        margin-inline-start: 2%;
+    }
+
+    .minwor1 {
+        color: #2E8753;
+        font-family: "Playfair Display";
+        font-size: 23.56px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        margin-bottom: 9%;
+        margin-inline-start: 2%;
+        transform: translate(5px, 100px);
+    }
+
+    .wor2 {
+        color: #2E8753;
+        font-family: "Playfair Display";
+        font-size: 42.83px;
+        font-style: italic;
+        font-weight: 800;
+        line-height: normal;
+        margin-inline-start: 2%;
+    }
+    
+    .minwor2 { 
+        color: #2E8753;
+        font-family: "Playfair Display";
+        font-size: 23.56px;
+        font-style: italic;
+        font-weight: 700;
+        line-height: normal;
+        margin-bottom: 2%;
+        margin-inline-start: 2%;
+    }
+
+    .wor3 {
+        color: #2E8753;
+        font-family: "Playfair Display";
+        font-size: 42.83px;
+        font-style: normal;
+        font-weight: 800;
+        line-height: normal;
+        margin-inline-start: 2%;
+    }
+    
+    .minwor3 {
+        color: #2E8753;
+        font-family: "Playfair Display";
+        font-size: 23.56px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        margin-inline-start: 2%;
+    }
+
+    img {
+        position: absolute;
+        top: 0;
+    }
+}
+
+.block5 {
+    width: 1440px;
+    height: 1600px;
+    background-color: #2E8753;
+    position: relative;
+
+    img {
+        position: absolute;
+        top: 0;
+    }
+}
